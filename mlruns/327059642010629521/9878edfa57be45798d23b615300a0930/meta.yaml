@@ -1,0 +1,15 @@
+artifact_uri: file:///C:/Users/choud/Desktop/Practice%20ML/Earthquake%20prediction/mlruns/327059642010629521/9878edfa57be45798d23b615300a0930/artifacts
+end_time: 1759727147830
+entry_point_name: ''
+experiment_id: '327059642010629521'
+lifecycle_stage: active
+run_id: 9878edfa57be45798d23b615300a0930
+run_name: SVC
+run_uuid: 9878edfa57be45798d23b615300a0930
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1759727145512
+status: 3
+tags: []
+user_id: choud

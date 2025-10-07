@@ -1,0 +1,15 @@
+artifact_uri: file:///C:/Users/choud/Desktop/Practice%20ML/Earthquake%20prediction/mlruns/327059642010629521/80bd4163302c4d59ae995ffaf5eac3e0/artifacts
+end_time: 1759727139788
+entry_point_name: ''
+experiment_id: '327059642010629521'
+lifecycle_stage: active
+run_id: 80bd4163302c4d59ae995ffaf5eac3e0
+run_name: Decision Tree
+run_uuid: 80bd4163302c4d59ae995ffaf5eac3e0
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1759727137021
+status: 3
+tags: []
+user_id: choud

@@ -1,0 +1,14 @@
+aliases: []
+creation_timestamp: 1759727985516
+current_stage: None
+description: ''
+last_updated_timestamp: 1759727985516
+name: EarthquakePrediction_ML_Comparison
+run_id: d8310ab6e25240b1a05d584b90c2ed84
+run_link: ''
+source: file:///C:/Users/choud/Desktop/Practice%20ML/Earthquake%20prediction/mlruns/327059642010629521/d8310ab6e25240b1a05d584b90c2ed84/artifacts/model
+status: READY
+status_message: null
+storage_location: file:///C:/Users/choud/Desktop/Practice%20ML/Earthquake%20prediction/mlruns/327059642010629521/d8310ab6e25240b1a05d584b90c2ed84/artifacts/model
+user_id: null
+version: 1

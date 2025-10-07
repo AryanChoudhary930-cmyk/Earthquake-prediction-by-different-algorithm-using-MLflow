@@ -1,0 +1,15 @@
+artifact_uri: file:///C:/Users/choud/Desktop/Practice%20ML/Earthquake%20prediction/mlruns/327059642010629521/5274d0dfe31349fda4e4240b7c0b9909/artifacts
+end_time: 1759727145507
+entry_point_name: ''
+experiment_id: '327059642010629521'
+lifecycle_stage: active
+run_id: 5274d0dfe31349fda4e4240b7c0b9909
+run_name: Gradient Boosting
+run_uuid: 5274d0dfe31349fda4e4240b7c0b9909
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1759727142489
+status: 3
+tags: []
+user_id: choud

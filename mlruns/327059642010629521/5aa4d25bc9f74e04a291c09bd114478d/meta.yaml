@@ -1,0 +1,16 @@
+artifact_uri: file:///C:/Users/choud/Desktop/Practice%20ML/Earthquake%20prediction/mlruns/327059642010629521/5aa4d25bc9f74e04a291c09bd114478d/artifacts
+deleted_time: 1759727184170
+end_time: 1759727020793
+entry_point_name: ''
+experiment_id: '327059642010629521'
+lifecycle_stage: deleted
+run_id: 5aa4d25bc9f74e04a291c09bd114478d
+run_name: Logistic Regression
+run_uuid: 5aa4d25bc9f74e04a291c09bd114478d
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1759727020701
+status: 4
+tags: []
+user_id: choud
